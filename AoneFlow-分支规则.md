@@ -20,6 +20,9 @@ AoneFlow 有三种分支类型：主干分支、特性分支、发布分支。�
 - feature/xxx
 
     特性分支，用于需求开发。
+- bugfix/xxx
+
+    bugfix 分支，流程与 feature 分支相同。
 
 - daily/xxx
 
