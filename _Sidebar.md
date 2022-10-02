@@ -3,6 +3,7 @@
 - [[开发流水线步骤]]
 - [[上线流水线步骤]]
 - [[Build Configuration 模版]]
+  - [[template_tool_create_daily]]
 - [[流水线时序图]]
 - [[权限管理]]
 - [[常见问题]]
